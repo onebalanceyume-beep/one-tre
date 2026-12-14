@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://one-tre.com/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -69,6 +69,12 @@
   <url>
     <loc>https://one-tre.com/blog/katakori-shisei-kintore-yonago.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://one-tre.com/blog/youtsuu-personal-gym-mae-yonago.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
