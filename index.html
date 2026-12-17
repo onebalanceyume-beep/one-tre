@@ -948,6 +948,7 @@ p, h1, h2, h3, h4, span, li, div { line-break: strict; word-break: auto-phrase; 
   transition: all 0.3s;
   border: 2px solid #fff;
 }
+.floating-btn.is-hidden{opacity:0;pointer-events:none;transform:translateY(12px);}
 .floating-btn:hover {
   background: var(--gold-dark);
   transform: translateY(-2px);
@@ -1232,7 +1233,7 @@ body.menu-open { overflow: hidden; }
 .concern__group--men .concern__group-sub{font-size:14px;margin-bottom:10px;}
 .concern__group--men .concern__item{border-top-color:#e5e5e5;color:#666;font-size:13px;}
 .concern__group--men .concern__item::before{background:var(--gold);}
-.nx-cta--hero a{min-width:240px;}
+.nx-cta--hero a{display:block;width:100%;max-width:360px;margin:0 auto;box-sizing:border-box;padding:18px 24px;font-size:16px;font-weight:700;}
 .nx-method{background:var(--bg-soft);padding:80px 24px;}
 .nx-steps{max-width:900px;margin:36px auto;display:grid;grid-template-columns:1fr;gap:20px;}
 .nx-step{background:#fff;border:1px solid var(--gold);}
@@ -1275,8 +1276,6 @@ section.fv .nx-trial{margin-top:8px;}
     <p class="fv__welcome">— 運動初心者の方、大歓迎です。—</p>
     <p class="nx-trial">体験 約40分　<strong>3,300円</strong></p>
     <p class="nx-hero-note">本セッションは50分です</p>
-    <ul class="nx-hero-points"><li>姿勢・肩こり・腰痛のご相談もOK</li><li>無料駐車場あり</li></ul>
-    <p class="nx-hero-caution">※痛みや疾患がある場合は、先に医療機関へご相談ください。</p>
     <div class="nx-cta nx-cta--hero"><a href="https://one-tre.com/yoyaku/">体験予約（約40分・3,300円）→</a></div>
   </div>
   <p class="fv__scroll">SCROLL ↓</p>
@@ -2116,5 +2115,11 @@ section.fv .nx-trial{margin-top:8px;}
 </a>
 
 
+<script>
+(function(){try{var f=document.querySelector('.floating-btn'),h=document.querySelector('.nx-cta--hero');
+if(!f||!h||!('IntersectionObserver' in window))return;
+f.style.transition='opacity .25s, transform .25s';
+new IntersectionObserver(function(e){f.classList.toggle('is-hidden',e[0].isIntersecting);},{threshold:0.1}).observe(h);}catch(_){}})();
+</script>
 </body>
 </html>
