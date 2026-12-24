@@ -1223,7 +1223,7 @@ body.menu-open { overflow: hidden; }
 .ny-band b{color:#c9a961;font-weight:700}
 </style>
 <div class="ny-band ny-temp" id="nyBand" role="note"><b>年末年始休業</b>　12/29（火）18:00〜1/4（月）<br>1/5（火）から通常営業</div>
-<script>/* 年末年始のお知らせ：2027/1/5 0時（日本時間）以降は自動で非表示。表示中は帯をヘッダー直下に置き、メニューボタンを帯の下へずらす */(function(){var expired=Date.now()>=Date.parse('2027-01-05T00:00:00+09:00');function fit(){var b=document.getElementById('nyBand');if(!b)return;if(expired){document.querySelectorAll('.ny-temp').forEach(function(e){e.style.display='none';});return;}var h=document.querySelector('.header');var top=h?h.offsetHeight:48;b.style.top=top+'px';var m=document.getElementById('hamburgerBtn');if(m){m.style.top=(top+b.offsetHeight+8)+'px';}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',fit);}else{fit();}window.addEventListener('load',fit);window.addEventListener('resize',fit);})();</script>
+<script>/* 年末年始のお知らせ：2027/1/5 0時（日本時間）以降は自動で非表示。表示中は帯をヘッダー直下に置き、本文を帯の高さぶん下げる */(function(){var expired=Date.now()>=Date.parse('2027-01-05T00:00:00+09:00');function fit(){var b=document.getElementById('nyBand');if(!b)return;if(expired){document.querySelectorAll('.ny-temp').forEach(function(e){e.style.display='none';});return;}var h=document.querySelector('.header');var top=h?h.offsetHeight:48;b.style.top=top+'px';document.body.style.paddingTop=b.offsetHeight+'px';document.documentElement.style.scrollPaddingTop=(top+b.offsetHeight+16)+'px';}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',fit);}else{fit();}window.addEventListener('load',fit);window.addEventListener('resize',fit);})();</script>
 
 <style>
 .nx-trial{margin-top:20px;font-size:14px;letter-spacing:2px;}
