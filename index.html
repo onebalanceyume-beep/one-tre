@@ -1222,7 +1222,7 @@ body.menu-open { overflow: hidden; }
 .ny-band{position:fixed;left:0;right:0;top:48px;z-index:99;background:#2a2a2a;color:#fff;text-align:center;font-family:Helvetica,"Helvetica Neue",Arial,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;font-size:clamp(11px,3.2vw,13px);line-height:1.5;letter-spacing:.06em;padding:6px 12px;border-bottom:1px solid #c9a961}
 .ny-band b{color:#c9a961;font-weight:700}
 </style>
-<div class="ny-band ny-temp" id="nyBand" role="note"><b>年末年始休業</b>　12/29（火）18:00〜1/4（月）<br>1/5（火）から通常営業</div>
+<div class="ny-band ny-temp" id="nyBand" role="note"><b>年末年始の特別営業</b>　12/30（水）〜1/4（月）は <b>9:00〜13:00</b>（受付12:00まで）<br>1/2（土）はお休み・12/29（火）は18:00まで・1/5（火）から通常営業</div>
 <script>/* 年末年始のお知らせ：2027/1/5 0時（日本時間）以降は自動で非表示。表示中は帯をヘッダー直下に置き、本文を帯の高さぶん下げる */(function(){var expired=Date.now()>=Date.parse('2027-01-05T00:00:00+09:00');function fit(){var b=document.getElementById('nyBand');if(!b)return;if(expired){document.querySelectorAll('.ny-temp').forEach(function(e){e.style.display='none';});return;}var h=document.querySelector('.header');var top=h?h.offsetHeight:48;b.style.top=top+'px';document.body.style.paddingTop=b.offsetHeight+'px';document.documentElement.style.scrollPaddingTop=(top+b.offsetHeight+16)+'px';}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',fit);}else{fit();}window.addEventListener('load',fit);window.addEventListener('resize',fit);})();</script>
 
 <style>
@@ -2068,7 +2068,7 @@ section.fv .nx-trial{margin-top:8px;}
     </div>
     <div class="info__row">
       <span class="info__row-label">CLOSE</span>
-      <span style="text-align:right">日曜日・祝日<span class="ny-temp" style="display:block;line-height:1.7;color:#a88944">年末年始 12/29 18:00〜1/4 休業</span></span>
+      <span style="text-align:right">日曜日・祝日<span class="ny-temp" style="display:block;line-height:1.7;color:#a88944">年末年始 12/30〜1/4 は 9:00〜13:00（受付12:00まで）<br>1/2 は休業・12/29 は18:00まで</span></span>
     </div>
     <div class="info__row">
       <span class="info__row-label">PARKING</span>
